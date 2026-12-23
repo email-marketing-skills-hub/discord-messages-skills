@@ -1,0 +1,26 @@
+{
+  "name": "discord-messages-skills",
+  "displayName": "Discord Messages - Automations.app",
+  "version": "1.0.0",
+  "description": "15 practical Discord message Agent Skills for channel briefs, announcements, threads, forum posts, formatting, mention safety, events, editorial calendars, media, onboarding, moderation, feedback, corrections, reporting and review-ready handoffs.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/discord-messages-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Discord messages",
+    "Discord community",
+    "Discord announcements",
+    "Discord threads",
+    "forum posts",
+    "community management",
+    "message scheduling",
+    "notification safety",
+    "editorial review",
+    "agent skills"
+  ]
+}
