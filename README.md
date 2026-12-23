@@ -1,5 +1,7 @@
 # Discord Messages - Automations.app
 
+![Discord message planning cover](assets/cover.png)
+
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/discord-messages-skills).**
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
