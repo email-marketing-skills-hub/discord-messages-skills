@@ -1,8 +1,8 @@
 {
   "name": "discord-messages-skills",
-  "displayName": "Discord Messages - Automations.app",
-  "version": "1.0.0",
-  "description": "15 practical Discord message Agent Skills for channel briefs, announcements, threads, forum posts, formatting, mention safety, events, editorial calendars, media, onboarding, moderation, feedback, corrections, reporting and review-ready handoffs.",
+  "displayName": "Discord Messages Skills by Automations.app",
+  "version": "1.0.1",
+  "description": "Independent writing skills developed by Automations.app for use with Discord. Not affiliated with, sponsored by, or endorsed by Discord. Draft channel messages, announcements, replies, forum posts, event reminders and community notices. 15 instruction-only skills; no account connection or sending.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"

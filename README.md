@@ -1,10 +1,12 @@
-# Discord Messages - Automations.app
+# Discord Messages Skills by Automations.app
 
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/discord-messages-skills).**
 
-[Automations.app](https://automations.app/) · [MIT License](LICENSE)
+[Automations.app](https://automations.app/) · [Plugin documentation](https://github.com/email-marketing-skills-hub/discord-messages-skills#readme) · [Plugin support and issues](https://github.com/email-marketing-skills-hub/discord-messages-skills/issues) · [MIT License](LICENSE)
 
-15 practical Discord message Agent Skills for channel briefs, announcements, threads, forum posts, formatting, mention safety, events, editorial calendars, media, onboarding, moderation, feedback, corrections, reporting and review-ready handoffs.
+Independent writing skills developed by Automations.app for use with Discord. Not affiliated with, sponsored by, or endorsed by Discord. Draft channel messages, announcements, replies, forum posts, event reminders and community notices. 15 instruction-only skills; no account connection or sending.
+
+Includes destination briefs, announcements, threads, forums, formatting, mentions, events, calendars, media, onboarding, moderation, feedback, corrections, reporting and approval handoffs.
 
 Plan useful Discord community communications, draft for specific audiences, keep notifications controlled, schedule an editorial plan and prepare an approval-ready handoff. Unlike a general social content calendar, this pack focuses on channel-specific communication, threads, forums, community events and moderator-reviewed messaging.
 
@@ -47,9 +49,13 @@ Use public, authorized minimal/sanitized or fictional inputs. Do not share priva
 
 > Draft a community event announcement, a short reminder, and a private moderator note from my approved brief. Show me the suggested destinations and timing, check for unintended notifications, and don't send anything.
 
+> Rewrite this long message into a short channel update and a forum thread opener. Preserve the verified details and avoid active mentions.
+ 
+> Prepare an outreach-free community event announcement and a one-day reminder draft, with the time zone, accessibility notes, and exact human approval checks. Do not schedule or post.
+ 
 See the [fictional community message review](examples/community-message-review.md).
 
-## Official Discord references
+## External platform documentation (reference links only)
 
 - [Announcement channels](https://support.discord.com/hc/en-us/articles/360032008192-Announcement-Channel-FAQ): announcement audiences and publication.
 - [Forum channels](https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ): organized discussion and tags.
@@ -57,4 +63,4 @@ See the [fictional community message review](examples/community-message-review.m
 - [Message documentation](https://docs.discord.com/developers/resources/message): current message and mention behavior.
 - [Community Guidelines](https://discord.com/guidelines) and [Platform Manipulation Policy](https://discord.com/safety/platform-manipulation-policy-explainer): safety and authentic community behavior.
 
-This independent skills pack is not affiliated with, sponsored by, or endorsed by Discord. It does not represent an official Discord product or current Automations.app connector.
+Developed and maintained by Automations.app. Discord is identified only to describe the messaging context for these writing skills. The external documentation links above point to materials published by Discord, not resources provided or controlled by Automations.app. This software is independent, not affiliated with, sponsored by, or endorsed by Discord. It does not connect to Discord or publish messages. For product or security questions about this pack, use the Automations.app website or repository Issues.
